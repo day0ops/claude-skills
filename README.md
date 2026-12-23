@@ -10,6 +10,7 @@ reference confidential or company-internal detail.
 
 - [`obsidian`](obsidian/SKILL.md) - find, navigate, read, and edit notes in
   the personal and work Obsidian vaults.
+- [`excalidraw-upload`](excalidraw-upload/SKILL.md) - upload local `.excalidraw` files to an Excalidraw+ workspace, and update or share them on request.
 
 ## Using these skills
 
